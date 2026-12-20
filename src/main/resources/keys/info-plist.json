@@ -1,0 +1,1103 @@
+[
+  {
+    "key": "CFBundleIdentifier",
+    "type": "string",
+    "description": "Unique reverse-DNS identifier of the bundle.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleName",
+    "type": "string",
+    "description": "Short name of the bundle, up to 15 characters.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleDisplayName",
+    "type": "string",
+    "description": "User-visible name of the bundle shown under the icon.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleVersion",
+    "type": "string",
+    "description": "Build number of the bundle, identifying an iteration of the app.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleShortVersionString",
+    "type": "string",
+    "description": "Release version number of the bundle shown to users.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleExecutable",
+    "type": "string",
+    "description": "Name of the bundle's main executable file.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundlePackageType",
+    "type": "string",
+    "description": "Four-letter code identifying the bundle type, such as APPL.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ],
+    "values": [
+      "APPL",
+      "FMWK",
+      "BNDL"
+    ]
+  },
+  {
+    "key": "CFBundleInfoDictionaryVersion",
+    "type": "string",
+    "description": "Version of the Info.plist structure, normally 6.0.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleDevelopmentRegion",
+    "type": "string",
+    "description": "Default localization region or language of the bundle.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleLocalizations",
+    "type": "array",
+    "description": "List of language and region identifiers the bundle supports.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleURLTypes",
+    "type": "array",
+    "description": "Array of dictionaries describing URL schemes the app handles.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleDocumentTypes",
+    "type": "array",
+    "description": "Array of dictionaries describing document types the app can open.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleIconFile",
+    "type": "string",
+    "description": "Name of the icon file for the bundle.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "CFBundleIconFiles",
+    "type": "array",
+    "description": "Array of icon file names used by the app.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "CFBundleIconName",
+    "type": "string",
+    "description": "Name of the icon in an asset catalog used as the app icon.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleIcons",
+    "type": "dict",
+    "description": "Dictionary describing the app icons and alternate icons.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleAllowMixedLocalizations",
+    "type": "boolean",
+    "description": "Whether the app may mix localized resources from several languages.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleSpokenName",
+    "type": "string",
+    "description": "Pronunciation of the app name for accessibility speech.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleSupportedPlatforms",
+    "type": "array",
+    "description": "Platforms the bundle was built to support.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "CFBundleExecutablePath",
+    "type": "string",
+    "description": "Path of the bundle's executable file.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "LSApplicationCategoryType",
+    "type": "string",
+    "description": "App Store category of the app, expressed as a UTI string.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "LSMinimumSystemVersion",
+    "type": "string",
+    "description": "Minimum macOS version required to run the app.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "LSRequiresIPhoneOS",
+    "type": "boolean",
+    "description": "Indicates the app runs on iOS-based systems.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "LSUIElement",
+    "type": "boolean",
+    "description": "Whether the app is an agent app that has no Dock icon or menu bar.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "LSBackgroundOnly",
+    "type": "boolean",
+    "description": "Whether the app runs only in the background.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "LSApplicationQueriesSchemes",
+    "type": "array",
+    "description": "URL schemes the app may query with canOpenURL.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "LSSupportsOpeningDocumentsInPlace",
+    "type": "boolean",
+    "description": "Whether the app can open documents in place from other apps.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "MinimumOSVersion",
+    "type": "string",
+    "description": "Minimum iOS version required to run the app.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "ITSAppUsesNonExemptEncryption",
+    "type": "boolean",
+    "description": "Declares whether the app uses encryption not exempt from export rules.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "ITSEncryptionExportComplianceCode",
+    "type": "string",
+    "description": "Export compliance code issued by App Store Connect for the app's encryption.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UILaunchStoryboardName",
+    "type": "string",
+    "description": "Name of the storyboard used as the launch screen.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UIMainStoryboardFile",
+    "type": "string",
+    "description": "Name of the main storyboard file loaded at launch.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UISupportedInterfaceOrientations",
+    "type": "array",
+    "description": "Interface orientations the app supports.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ],
+    "values": [
+      "UIInterfaceOrientationPortrait",
+      "UIInterfaceOrientationPortraitUpsideDown",
+      "UIInterfaceOrientationLandscapeLeft",
+      "UIInterfaceOrientationLandscapeRight"
+    ]
+  },
+  {
+    "key": "UISupportedInterfaceOrientations~ipad",
+    "type": "array",
+    "description": "Interface orientations the app supports on iPad.",
+    "platforms": [
+      "ios"
+    ],
+    "values": [
+      "UIInterfaceOrientationPortrait",
+      "UIInterfaceOrientationPortraitUpsideDown",
+      "UIInterfaceOrientationLandscapeLeft",
+      "UIInterfaceOrientationLandscapeRight"
+    ]
+  },
+  {
+    "key": "UIBackgroundModes",
+    "type": "array",
+    "description": "Background execution modes the app requires.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ],
+    "values": [
+      "audio",
+      "location",
+      "voip",
+      "external-accessory",
+      "bluetooth-central",
+      "bluetooth-peripheral",
+      "fetch",
+      "remote-notification",
+      "processing",
+      "nearby-interaction"
+    ]
+  },
+  {
+    "key": "UIRequiredDeviceCapabilities",
+    "type": "array",
+    "description": "Device features required for the app to be installable.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ],
+    "values": [
+      "armv7",
+      "arm64",
+      "wifi",
+      "telephony",
+      "sms",
+      "front-facing-camera",
+      "still-camera",
+      "auto-focus-camera",
+      "camera-flash",
+      "video-camera",
+      "accelerometer",
+      "gyroscope",
+      "magnetometer",
+      "gps",
+      "location-services",
+      "microphone",
+      "bluetooth-le",
+      "metal",
+      "nfc",
+      "healthkit",
+      "opengles-2",
+      "opengles-3",
+      "peer-peer",
+      "gamekit"
+    ]
+  },
+  {
+    "key": "UIStatusBarStyle",
+    "type": "string",
+    "description": "Style of the status bar at launch.",
+    "platforms": [
+      "ios"
+    ],
+    "values": [
+      "UIStatusBarStyleDefault",
+      "UIStatusBarStyleLightContent",
+      "UIStatusBarStyleDarkContent"
+    ]
+  },
+  {
+    "key": "UIStatusBarHidden",
+    "type": "boolean",
+    "description": "Whether the status bar is hidden at launch.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIViewControllerBasedStatusBarAppearance",
+    "type": "boolean",
+    "description": "Whether view controllers control the status bar appearance.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIUserInterfaceStyle",
+    "type": "string",
+    "description": "Forces a specific interface style for the app.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ],
+    "values": [
+      "Light",
+      "Dark",
+      "Automatic"
+    ]
+  },
+  {
+    "key": "UIApplicationSceneManifest",
+    "type": "dict",
+    "description": "Configuration of the app's scenes and their delegates.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UIApplicationSupportsIndirectInputEvents",
+    "type": "boolean",
+    "description": "Whether the app handles indirect input events such as a mouse or trackpad.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UIFileSharingEnabled",
+    "type": "boolean",
+    "description": "Whether the Documents directory is exposed to iTunes or Finder file sharing.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UISupportsDocumentBrowser",
+    "type": "boolean",
+    "description": "Whether the app uses the document browser to open documents.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIRequiresFullScreen",
+    "type": "boolean",
+    "description": "Whether the app opts out of multitasking and requires full screen on iPad.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIDeviceFamily",
+    "type": "array",
+    "description": "Device families, as numbers, that the app supports.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UILaunchScreen",
+    "type": "dict",
+    "description": "Launch screen configuration defined directly in the Info.plist.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UIPrerenderedIcon",
+    "type": "boolean",
+    "description": "Whether the system should skip adding gloss effects to the icon.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIApplicationExitsOnSuspend",
+    "type": "boolean",
+    "description": "Whether the app terminates instead of suspending in the background.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIAppFonts",
+    "type": "array",
+    "description": "Font files bundled with the app to register at launch.",
+    "platforms": [
+      "ios",
+      "tvos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "UIRequiresPersistentWiFi",
+    "type": "boolean",
+    "description": "Whether the app needs a persistent Wi-Fi connection.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIStatusBarTintParameters",
+    "type": "dict",
+    "description": "Parameters customizing the status bar tint.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "UIWindowSceneSessionRoleApplication",
+    "type": "array",
+    "description": "Scene configurations for the application window role.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSAppTransportSecurity",
+    "type": "dict",
+    "description": "Configures App Transport Security network connection requirements.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSAllowsArbitraryLoads",
+    "type": "boolean",
+    "description": "Disables App Transport Security restrictions when set to true.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSAllowsLocalNetworking",
+    "type": "boolean",
+    "description": "Allows loads to local network addresses without disabling ATS.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSExceptionDomains",
+    "type": "dict",
+    "description": "Per-domain exceptions to App Transport Security.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSHumanReadableCopyright",
+    "type": "string",
+    "description": "Copyright notice displayed to users.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrincipalClass",
+    "type": "string",
+    "description": "Name of the app's principal class.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSMainNibFile",
+    "type": "string",
+    "description": "Name of the main nib file loaded at launch.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSSupportsAutomaticTermination",
+    "type": "boolean",
+    "description": "Whether the system may terminate the app automatically when idle.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSSupportsSuddenTermination",
+    "type": "boolean",
+    "description": "Whether the app can be terminated quickly without cleanup.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSHighResolutionCapable",
+    "type": "boolean",
+    "description": "Whether the app supports high-resolution Retina displays.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSBonjourServices",
+    "type": "array",
+    "description": "Bonjour service types the app browses on the local network.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSUserActivityTypes",
+    "type": "array",
+    "description": "User activity types the app supports for Handoff and Siri.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSSupportsLiveActivities",
+    "type": "boolean",
+    "description": "Whether the app can start Live Activities.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "NSSupportsLiveActivitiesFrequentUpdates",
+    "type": "boolean",
+    "description": "Whether Live Activities may receive frequent updates.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "NSCameraUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the camera.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSMicrophoneUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the microphone.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPhotoLibraryUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs read access to the photo library.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPhotoLibraryAddUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs permission to add photos to the library.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSLocationWhenInUseUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs location access while in use.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSLocationAlwaysAndWhenInUseUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs location access at all times.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSLocationAlwaysUsageDescription",
+    "type": "string",
+    "description": "Deprecated text explaining why the app needs continuous location access.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSLocationUsageDescription",
+    "type": "string",
+    "description": "Explains why the macOS app needs location access.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSContactsUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to contacts.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSCalendarsUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to calendars.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSCalendarsFullAccessUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs full access to calendar events.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSRemindersUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to reminders.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSRemindersFullAccessUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs full access to reminders.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSMotionUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to motion and fitness data.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSBluetoothAlwaysUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to use Bluetooth.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSBluetoothPeripheralUsageDescription",
+    "type": "string",
+    "description": "Deprecated text explaining why the app shares data over Bluetooth.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSFaceIDUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to use Face ID.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSSpeechRecognitionUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to send speech to Apple for recognition.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSHealthShareUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to read HealthKit data.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSHealthUpdateUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to write HealthKit data.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSHomeKitUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the HomeKit configuration.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSAppleMusicUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the media library.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSUserTrackingUsageDescription",
+    "type": "string",
+    "description": "Explains why the app requests permission to track the user.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSLocalNetworkUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to devices on the local network.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSNearbyInteractionUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to use Nearby Interaction.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSSiriUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to integrate with Siri.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSNFCReaderUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to read NFC tags.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSDesktopFolderUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the Desktop folder.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSDocumentsFolderUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the Documents folder.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSDownloadsFolderUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the Downloads folder.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSAppleEventsUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs to send Apple events to other apps.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSSystemAdministrationUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs administrator privileges.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "NSFocusStatusUsageDescription",
+    "type": "string",
+    "description": "Explains why the app needs access to the user's Focus status.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  }
+]

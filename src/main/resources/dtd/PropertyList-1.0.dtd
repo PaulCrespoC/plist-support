@@ -1,0 +1,15 @@
+<!-- Structural definition of the Apple property list XML format (version 1.0).
+     Bundled so completion and validation work offline. -->
+<!ENTITY % plistObject "(array | data | date | dict | real | integer | string | true | false)">
+<!ELEMENT plist %plistObject;>
+<!ATTLIST plist version CDATA "1.0">
+<!ELEMENT array (%plistObject;)*>
+<!ELEMENT dict (key, %plistObject;)*>
+<!ELEMENT key (#PCDATA)>
+<!ELEMENT string (#PCDATA)>
+<!ELEMENT data (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT true EMPTY>
+<!ELEMENT false EMPTY>
+<!ELEMENT real (#PCDATA)>
+<!ELEMENT integer (#PCDATA)>

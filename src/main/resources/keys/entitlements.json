@@ -1,0 +1,484 @@
+[
+  {
+    "key": "aps-environment",
+    "type": "string",
+    "description": "Push notification environment the app connects to.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ],
+    "values": [
+      "development",
+      "production"
+    ]
+  },
+  {
+    "key": "com.apple.security.application-groups",
+    "type": "array",
+    "description": "App group identifiers the app may share data with.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.associated-domains",
+    "type": "array",
+    "description": "Domains associated with the app for universal links and shared credentials.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "keychain-access-groups",
+    "type": "array",
+    "description": "Keychain access groups the app can read and write.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.applesignin",
+    "type": "array",
+    "description": "Enables Sign in with Apple; the array contains Default.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ],
+    "values": [
+      "Default"
+    ]
+  },
+  {
+    "key": "com.apple.developer.in-app-payments",
+    "type": "array",
+    "description": "Apple Pay merchant identifiers the app can use.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.healthkit",
+    "type": "boolean",
+    "description": "Enables use of HealthKit.",
+    "platforms": [
+      "ios",
+      "watchos",
+      "visionos",
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.healthkit.access",
+    "type": "array",
+    "description": "Additional HealthKit capabilities such as health records.",
+    "platforms": [
+      "ios",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.icloud-container-identifiers",
+    "type": "array",
+    "description": "iCloud container identifiers the app can access.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.icloud-services",
+    "type": "array",
+    "description": "iCloud services the app uses.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ],
+    "values": [
+      "CloudKit",
+      "CloudDocuments"
+    ]
+  },
+  {
+    "key": "com.apple.developer.ubiquity-kvstore-identifier",
+    "type": "string",
+    "description": "Identifier of the iCloud key-value store used by the app.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.networking.networkextension",
+    "type": "array",
+    "description": "Network Extension provider types the app implements.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.networking.wifi-info",
+    "type": "boolean",
+    "description": "Allows access to the current Wi-Fi network information.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.nfc.readersession.formats",
+    "type": "array",
+    "description": "NFC tag formats the app can read.",
+    "platforms": [
+      "ios"
+    ],
+    "values": [
+      "NDEF",
+      "TAG"
+    ]
+  },
+  {
+    "key": "com.apple.developer.usernotifications.time-sensitive",
+    "type": "boolean",
+    "description": "Allows delivery of time-sensitive notifications.",
+    "platforms": [
+      "ios",
+      "macos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.devicecheck.appattest-environment",
+    "type": "string",
+    "description": "Selects the App Attest environment for the app.",
+    "platforms": [
+      "ios",
+      "macos",
+      "visionos"
+    ],
+    "values": [
+      "development",
+      "production"
+    ]
+  },
+  {
+    "key": "com.apple.developer.authentication-services.autofill-credential-provider",
+    "type": "boolean",
+    "description": "Allows the app to provide credentials for AutoFill.",
+    "platforms": [
+      "ios",
+      "macos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.carplay-audio",
+    "type": "boolean",
+    "description": "Enables CarPlay audio app support.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "com.apple.developer.carplay-charging",
+    "type": "boolean",
+    "description": "Enables CarPlay EV charging app support.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "com.apple.developer.carplay-maps",
+    "type": "boolean",
+    "description": "Enables CarPlay navigation app support.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "com.apple.developer.carplay-parking",
+    "type": "boolean",
+    "description": "Enables CarPlay parking app support.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "com.apple.developer.carplay-quick-ordering",
+    "type": "boolean",
+    "description": "Enables CarPlay quick food ordering app support.",
+    "platforms": [
+      "ios"
+    ]
+  },
+  {
+    "key": "com.apple.developer.siri",
+    "type": "boolean",
+    "description": "Enables Siri integration.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.game-center",
+    "type": "boolean",
+    "description": "Enables Game Center.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.family-controls",
+    "type": "boolean",
+    "description": "Enables the Family Controls and Screen Time APIs.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.weatherkit",
+    "type": "boolean",
+    "description": "Enables the WeatherKit service.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.developer.kernel.increased-memory-limit",
+    "type": "boolean",
+    "description": "Allows the app to exceed its default memory limit.",
+    "platforms": [
+      "ios",
+      "visionos"
+    ]
+  },
+  {
+    "key": "get-task-allow",
+    "type": "boolean",
+    "description": "Allows other processes such as debuggers to attach to the app.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "com.apple.security.app-sandbox",
+    "type": "boolean",
+    "description": "Enables the App Sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.network.client",
+    "type": "boolean",
+    "description": "Allows outgoing network connections in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.network.server",
+    "type": "boolean",
+    "description": "Allows incoming network connections in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.files.user-selected.read-only",
+    "type": "boolean",
+    "description": "Allows read access to files the user selects.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.files.user-selected.read-write",
+    "type": "boolean",
+    "description": "Allows read and write access to files the user selects.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.files.downloads.read-write",
+    "type": "boolean",
+    "description": "Allows read and write access to the Downloads folder.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.device.camera",
+    "type": "boolean",
+    "description": "Allows access to the camera in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.device.audio-input",
+    "type": "boolean",
+    "description": "Allows access to audio input in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.device.bluetooth",
+    "type": "boolean",
+    "description": "Allows access to Bluetooth devices in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.device.usb",
+    "type": "boolean",
+    "description": "Allows access to USB devices in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.personal-information.location",
+    "type": "boolean",
+    "description": "Allows access to location services in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.personal-information.addressbook",
+    "type": "boolean",
+    "description": "Allows access to the Contacts database in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.personal-information.calendars",
+    "type": "boolean",
+    "description": "Allows access to calendars in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.personal-information.photos-library",
+    "type": "boolean",
+    "description": "Allows access to the Photos library in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.print",
+    "type": "boolean",
+    "description": "Allows printing in the sandbox.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.automation.apple-events",
+    "type": "boolean",
+    "description": "Allows sending Apple events to other apps.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.cs.allow-jit",
+    "type": "boolean",
+    "description": "Allows creating writable and executable memory for JIT under the hardened runtime.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.cs.allow-unsigned-executable-memory",
+    "type": "boolean",
+    "description": "Allows executable memory without code signing under the hardened runtime.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.cs.disable-library-validation",
+    "type": "boolean",
+    "description": "Allows loading libraries signed by other teams under the hardened runtime.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.cs.allow-dyld-environment-variables",
+    "type": "boolean",
+    "description": "Allows dyld environment variables under the hardened runtime.",
+    "platforms": [
+      "macos"
+    ]
+  },
+  {
+    "key": "com.apple.security.cs.debugger",
+    "type": "boolean",
+    "description": "Allows the app to debug other processes under the hardened runtime.",
+    "platforms": [
+      "macos"
+    ]
+  }
+]

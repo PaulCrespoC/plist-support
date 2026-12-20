@@ -1,0 +1,129 @@
+[
+  {
+    "key": "NSPrivacyTracking",
+    "type": "boolean",
+    "description": "Whether the app or SDK uses data for tracking as defined by Apple.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyTrackingDomains",
+    "type": "array",
+    "description": "Internet domains that the app or SDK connects to for tracking.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyCollectedDataTypes",
+    "type": "array",
+    "description": "Dictionaries describing each data type the app or SDK collects.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyCollectedDataType",
+    "type": "string",
+    "description": "Category of collected data, using Apple's data type identifiers.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyCollectedDataTypeLinked",
+    "type": "boolean",
+    "description": "Whether the collected data is linked to the user's identity.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyCollectedDataTypeTracking",
+    "type": "boolean",
+    "description": "Whether the collected data is used for tracking.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyCollectedDataTypePurposes",
+    "type": "array",
+    "description": "Purposes for which the data type is collected.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyAccessedAPITypes",
+    "type": "array",
+    "description": "Dictionaries describing required-reason APIs the app or SDK uses.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  },
+  {
+    "key": "NSPrivacyAccessedAPIType",
+    "type": "string",
+    "description": "Category of the required-reason API being accessed.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ],
+    "values": [
+      "NSPrivacyAccessedAPICategoryFileTimestamp",
+      "NSPrivacyAccessedAPICategorySystemBootTime",
+      "NSPrivacyAccessedAPICategoryDiskSpace",
+      "NSPrivacyAccessedAPICategoryActiveKeyboards",
+      "NSPrivacyAccessedAPICategoryUserDefaults"
+    ]
+  },
+  {
+    "key": "NSPrivacyAccessedAPITypeReasons",
+    "type": "array",
+    "description": "Approved reason codes explaining why the required-reason API is used.",
+    "platforms": [
+      "ios",
+      "macos",
+      "tvos",
+      "watchos",
+      "visionos"
+    ]
+  }
+]

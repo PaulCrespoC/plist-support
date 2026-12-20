@@ -1,0 +1,47 @@
+<idea-plugin>
+    <id>com.devstdio.plist</id>
+    <name>Plist Support</name>
+    <vendor url="https://github.com/PaulCrespoC/plist-support">Paul Crespo</vendor>
+
+    <!-- The description is injected from README.md by the build. -->
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.xml</depends>
+
+    <resource-bundle>messages.PlistBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Text plists are plain XML: reuse the platform XML file type (highlighting, formatting, DTD). -->
+        <fileType name="XML" extensions="plist;entitlements;xcprivacy"/>
+        <fileEditorProvider implementation="com.devstdio.plist.editor.PlistEditorProvider"/>
+        <iconProvider implementation="com.devstdio.plist.xml.PlistFileIconProvider"/>
+        <standardResourceProvider implementation="com.devstdio.plist.xml.PlistDtdProvider"/>
+
+        <completion.contributor language="XML"
+                                implementationClass="com.devstdio.plist.keys.KeyCompletionContributor"/>
+        <lang.documentationProvider language="XML" order="first"
+                                    implementationClass="com.devstdio.plist.keys.PlistDocumentationProvider"/>
+
+        <localInspection language="XML" shortName="PlistStructure" groupName="Plist"
+                         displayName="Malformed property list structure" enabledByDefault="true" level="ERROR"
+                         implementationClass="com.devstdio.plist.inspection.PlistStructureInspection"/>
+        <localInspection language="XML" shortName="PlistKnownKeyType" groupName="Plist"
+                         displayName="Unexpected value type for a known Apple key" enabledByDefault="true" level="WARNING"
+                         implementationClass="com.devstdio.plist.inspection.PlistKnownKeyTypeInspection"/>
+    </extensions>
+
+    <actions>
+        <action id="Plist.ConvertToBinary" class="com.devstdio.plist.actions.ConvertToBinaryPlistAction"
+                text="Convert to Binary Plist"
+                description="Rewrite this XML property list as a binary plist (comments are not kept)">
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+        <action id="Plist.ConvertToXml" class="com.devstdio.plist.actions.ConvertToXmlPlistAction"
+                text="Convert to XML Plist"
+                description="Rewrite this binary property list as an XML plist">
+            <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
